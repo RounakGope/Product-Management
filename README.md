@@ -1,5 +1,4 @@
 # Product-Management
-# Product-Management
 
 A basic CRUD (Create, Read, Update, Delete) application built with Spring Boot (backend) and a frontend (e.g. React/Vue/Angular) to manage product data.
 
